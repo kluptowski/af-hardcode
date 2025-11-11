@@ -4,6 +4,10 @@
     <columns>NAME</columns>
     <columns>Keyword_for_Trigger__c</columns>
     <columns>Agent_Response_RTF__c</columns>
+    <columns>Action__c</columns>
+    <columns>Slack_Channel_ID__c</columns>
+    <columns>Canvas_ID_to_Share__c</columns>
+    <columns>Message_to_Channel_Text__c</columns>
     <filterScope>Everything</filterScope>
     <label>All</label>
 </ListView>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Last_Used_Timestamp_ID__c</fullName>
+    <description>Stamped via flow when a user sends this word.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Stamped via flow.</inlineHelpText>
+    <label>Last Used Timestamp ID</label>
+    <length>30</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

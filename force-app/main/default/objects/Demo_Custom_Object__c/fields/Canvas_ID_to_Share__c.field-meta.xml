@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Canvas_ID_to_Share__c</fullName>
+    <description>Go to a canvas, copy link, and grab the ID that starts with F. Example: enter F08NFUUCCBG in this field with a URL of https://slack-demo-11750.enterprise.slack.com/docs/T06HV1WLP4L/F08NFUUCCBG</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Go to a canvas, copy link, and grab the ID that starts with F. Example: enter F08NFUUCCBG in this field if your canvas has a URL of https://slack-demo-11750.enterprise.slack.com/docs/T06HV1WLP4L/F08NFUUCCBG. This will share the canvas with the target channel</inlineHelpText>
+    <label>Canvas ID to Share</label>
+    <length>15</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

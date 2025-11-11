@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Where_will_you_interact_with_agent__c</fullName>
+    <description>Passing into the agent and using to inform better instructions. Didn&apos;t prove to be required in testing but the presence of the instructions with it seemed to make everything work?</description>
+    <inlineHelpText>This helps the agent determine any potential differences in the format rendering. It&apos;s not even required..</inlineHelpText>
+    <label>Where will you interact with agent?</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Slack</fullName>
+                <default>true</default>
+                <label>Slack</label>
+            </value>
+            <value>
+                <fullName>Salesforce</fullName>
+                <default>false</default>
+                <label>Salesforce</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

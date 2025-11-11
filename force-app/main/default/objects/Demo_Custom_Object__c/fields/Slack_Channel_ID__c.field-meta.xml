@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Slack_Channel_ID__c</fullName>
+    <description>Included after 256 to reference the slack send message action</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Only populate this if you are sending it to a channel or sharing a canvas. The value should be the channel ID of the channel that you want a message sent to, which will start with a C. Messages sent will be from the Agent. Canvases shared will be from your running user.</inlineHelpText>
+    <label>Target Slack Channel ID</label>
+    <length>18</length>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

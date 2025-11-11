@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Action__c</fullName>
+    <description>Allows for configurability at the record level of what you want the agent to do. Would then need to be paired with agentforce instructions.</description>
+    <inlineHelpText>Leave this blank if you only want the agent to interact directly with you. 
+Select Send Message to send a message to a channel and select Share Canvas to share a canvas to a channel</inlineHelpText>
+    <label>Action</label>
+    <required>true</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>None</fullName>
+                <default>true</default>
+                <label>None</label>
+            </value>
+            <value>
+                <fullName>Send Message</fullName>
+                <default>false</default>
+                <label>Send Message</label>
+            </value>
+            <value>
+                <fullName>Share Canvas</fullName>
+                <default>false</default>
+                <label>Share Canvas</label>
+            </value>
+            <value>
+                <fullName>Create Salesforce Channel</fullName>
+                <default>false</default>
+                <label>Create Salesforce Channel</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

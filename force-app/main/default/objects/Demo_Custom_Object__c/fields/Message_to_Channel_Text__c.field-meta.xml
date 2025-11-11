@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Message_to_Channel_Text__c</fullName>
+    <description>Plain text format field that the agent converts to markdown.</description>
+    <inlineHelpText>This is what the agent will send to the channel. For formatting, use markdown. For example _this is italics_. (https://www.markdownguide.org/cheat-sheet/) I know this is annoying, but in testing it works well.</inlineHelpText>
+    <label>Agent&apos;s Message to Channel (Text)</label>
+    <length>32768</length>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>LongTextArea</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

@@ -1,0 +1,61 @@
+{
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "outputAction" : {
+      "title" : "outputAction",
+      "description" : "The value of this corresponds to the next action that the agent should use",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "outputCanvasID" : {
+      "title" : "outputCanvasID",
+      "description" : "ID of the canvas that should be shared. If this value is populated from the flow, use it later as the value of the Slack Canvas ID input variable to the Share a Slack Canvas action.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "outputChannelID" : {
+      "title" : "outputChannelID",
+      "description" : "This is the slack channel ID to send the vOutputAgentResponse to. If blank, ignore. If populated, then you will use the Send Message to Slack Channel action and use this value as the Slack Channel ID input.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "outputChannelMessage" : {
+      "title" : "outputChannelMessage",
+      "description" : "Message that the agent should send into a channel",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "vOutputAgentResponse" : {
+      "title" : "vOutputAgentResponse",
+      "description" : "Text that the agent should respond to the running user with",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : true,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    },
+    "vResponseUI" : {
+      "title" : "vResponseUI",
+      "description" : "vResponseUI, which will be either \"slack\" or \"salesforce\". You must return the response in the vOutputAgentResponse output variable using formatting appropriate to the platform based on this value.  If absent, assume to render based on slack formatting principles.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isDisplayable" : false,
+      "copilotAction:isUsedByPlanner" : true,
+      "copilotAction:useHydratedPrompt" : false
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

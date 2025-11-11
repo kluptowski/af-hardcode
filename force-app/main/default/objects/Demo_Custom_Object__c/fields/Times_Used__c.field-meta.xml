@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Times_Used__c</fullName>
+    <description>This is incremented via flow every single time its used by an agent. This operates to measure adoption but also a mechanism to chain automation together. You would be able to create a record triggered flow that runs off of this field changing and the keyword equaling what you care about.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>This is incremented via flow every single time its used by an agent.</inlineHelpText>
+    <label>Times Used</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

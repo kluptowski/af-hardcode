@@ -1,0 +1,29 @@
+{
+  "required" : [ "vInputQuestionFromAgentforce" ],
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "inputSessionID" : {
+      "title" : "inputSessionID",
+      "description" : "Context variable supplied directly from agentforce interaction of the session key. ",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "inputSlackMessageTimestamp" : {
+      "title" : "inputSlackMessageTimestamp",
+      "description" : "Message timestamp of the slack interaction with the agent. To be sent in every single time that the utterance to the agent happens via slack.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : false
+    },
+    "vInputQuestionFromAgentforce" : {
+      "title" : "vInputQuestionFromAgentforce",
+      "description" : "This is the prompt that the end user sends the agent in agentforce. Value passed in directly from agentforce interaction.",
+      "lightning:type" : "lightning__textType",
+      "lightning:isPII" : false,
+      "copilotAction:isUserInput" : true
+    }
+  },
+  "lightning:type" : "lightning__objectType",
+  "lightning:textIndexed" : true
+}

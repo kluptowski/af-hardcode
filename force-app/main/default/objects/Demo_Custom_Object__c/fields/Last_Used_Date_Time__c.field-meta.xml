@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Last_Used_Date_Time__c</fullName>
+    <description>Flow will provide the date/time value on the record whenever its used by the agent. this is because employee agents do not store any message session context variables</description>
+    <inlineHelpText>Stamped via flow to find the last time this was used.</inlineHelpText>
+    <label>Last Used Date/Time</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>

@@ -4,7 +4,7 @@
     <caseSensitive>false</caseSensitive>
     <description>for the flow to have multi-turn agent conversations.</description>
     <externalId>false</externalId>
-    <inlineHelpText>Will always operate as a &quot;contains&quot; / Must be unique</inlineHelpText>
+    <inlineHelpText>If the agent sees this word, it will respond accordingly. Will always operate as a &quot;contains&quot; / Must be a unique value or else you wont be able to save this record.</inlineHelpText>
     <label>Keyword for Trigger</label>
     <length>255</length>
     <required>false</required>
